@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YigithanMicroservice.AppHost", "YigithanMicroservice.AppHost\YigithanMicroservice.AppHost.csproj", "{8F4FA7E9-4919-4484-8745-2641B0F7EFC2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YigithanMicroservice.ServiceDefaults", "YigithanMicroservice.ServiceDefaults\YigithanMicroservice.ServiceDefaults.csproj", "{3618306F-32DB-4A5F-9193-88CA1186A66D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CORE", "CORE\CORE.csproj", "{42306E56-F438-4D59-BF68-3E1BB8272DE8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Locations.API", "Locations.API\Locations.API.csproj", "{860BDEBE-F344-4B71-B1F6-83EDB7471CBA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Locations.APP", "Locations.APP\Locations.APP.csproj", "{0B009830-A678-43DD-B497-0AAFB0F6F5F3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8F4FA7E9-4919-4484-8745-2641B0F7EFC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F4FA7E9-4919-4484-8745-2641B0F7EFC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F4FA7E9-4919-4484-8745-2641B0F7EFC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F4FA7E9-4919-4484-8745-2641B0F7EFC2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3618306F-32DB-4A5F-9193-88CA1186A66D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3618306F-32DB-4A5F-9193-88CA1186A66D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3618306F-32DB-4A5F-9193-88CA1186A66D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3618306F-32DB-4A5F-9193-88CA1186A66D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42306E56-F438-4D59-BF68-3E1BB8272DE8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42306E56-F438-4D59-BF68-3E1BB8272DE8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42306E56-F438-4D59-BF68-3E1BB8272DE8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42306E56-F438-4D59-BF68-3E1BB8272DE8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{860BDEBE-F344-4B71-B1F6-83EDB7471CBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{860BDEBE-F344-4B71-B1F6-83EDB7471CBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{860BDEBE-F344-4B71-B1F6-83EDB7471CBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{860BDEBE-F344-4B71-B1F6-83EDB7471CBA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B009830-A678-43DD-B497-0AAFB0F6F5F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B009830-A678-43DD-B497-0AAFB0F6F5F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B009830-A678-43DD-B497-0AAFB0F6F5F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B009830-A678-43DD-B497-0AAFB0F6F5F3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

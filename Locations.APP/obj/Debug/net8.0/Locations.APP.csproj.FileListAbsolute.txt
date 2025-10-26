@@ -1,0 +1,17 @@
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/bin/Debug/net8.0/Locations.APP.deps.json
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/bin/Debug/net8.0/Locations.APP.dll
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/bin/Debug/net8.0/Locations.APP.pdb
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/bin/Debug/net8.0/CORE.dll
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/bin/Debug/net8.0/CORE.pdb
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/obj/Debug/net8.0/Locations.APP.csproj.AssemblyReference.cache
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/obj/Debug/net8.0/Locations.APP.GeneratedMSBuildEditorConfig.editorconfig
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/obj/Debug/net8.0/Locations.APP.AssemblyInfoInputs.cache
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/obj/Debug/net8.0/Locations.APP.AssemblyInfo.cs
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/obj/Debug/net8.0/Locations.APP.csproj.CoreCompileInputs.cache
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/obj/Debug/net8.0/Location.34AC5302.Up2Date
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/obj/Debug/net8.0/Locations.APP.dll
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/obj/Debug/net8.0/refint/Locations.APP.dll
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/obj/Debug/net8.0/Locations.APP.pdb
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/obj/Debug/net8.0/ref/Locations.APP.dll
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/bin/Debug/net8.0/Locations.APP.runtimeconfig.json
+/Users/han/RiderProjects/YigithanMicroservice/Locations.APP/obj/Debug/net8.0/Locations.APP.genruntimeconfig.cache

@@ -1,0 +1,12 @@
+/Users/han/RiderProjects/YigithanMicroservice/CORE/bin/Debug/net8.0/CORE.deps.json
+/Users/han/RiderProjects/YigithanMicroservice/CORE/bin/Debug/net8.0/CORE.dll
+/Users/han/RiderProjects/YigithanMicroservice/CORE/bin/Debug/net8.0/CORE.pdb
+/Users/han/RiderProjects/YigithanMicroservice/CORE/obj/Debug/net8.0/CORE.csproj.AssemblyReference.cache
+/Users/han/RiderProjects/YigithanMicroservice/CORE/obj/Debug/net8.0/CORE.GeneratedMSBuildEditorConfig.editorconfig
+/Users/han/RiderProjects/YigithanMicroservice/CORE/obj/Debug/net8.0/CORE.AssemblyInfoInputs.cache
+/Users/han/RiderProjects/YigithanMicroservice/CORE/obj/Debug/net8.0/CORE.AssemblyInfo.cs
+/Users/han/RiderProjects/YigithanMicroservice/CORE/obj/Debug/net8.0/CORE.csproj.CoreCompileInputs.cache
+/Users/han/RiderProjects/YigithanMicroservice/CORE/obj/Debug/net8.0/CORE.dll
+/Users/han/RiderProjects/YigithanMicroservice/CORE/obj/Debug/net8.0/refint/CORE.dll
+/Users/han/RiderProjects/YigithanMicroservice/CORE/obj/Debug/net8.0/CORE.pdb
+/Users/han/RiderProjects/YigithanMicroservice/CORE/obj/Debug/net8.0/ref/CORE.dll
